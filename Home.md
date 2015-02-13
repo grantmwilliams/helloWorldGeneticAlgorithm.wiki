@@ -10,3 +10,5 @@ This site will be broken up into the following different parts:
 * The Parts of a Genetic Algorithm
 * Parallel Genetic Algorithm Design
 * Full Implementations of Genetic Algorithms
+
+## Optimization Problems - Why Use Heuristic Solutions?
