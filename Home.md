@@ -26,9 +26,9 @@ An example continuous optimization problem would be a manufacturing company atte
 Combinatorial optimization problems differ in that each variable is a discrete type of data. Variables are represented as integers, graph lines, or even a permutation.
 
 Some famous examples are the Traveling Salesman Problem, the Knapsack Problem, and Minimum Spanning Tree Problems.
-The Traveling Salesman Problem consists of a number of cities with the goal being to find the shortest that allows the 'salesman' to get to each city 1 time and only 1 time.
+The Traveling Salesman Problem consists of a number of cities with the goal being to find the shortest that allows the 'salesman' to visit each city 1 time and only 1 time.
 
 ### Why Use a Heuristic Solution?
-Heuristic solutions are defined as solution techniques that are not necessarily optimal, but are close enough to optimal for the task at hand. For example if you wanted to find the absolute best path through a Traveling Salesman Problem  with 80,000 cities you would have to test every possible combination of each city; however, if you were willing to except a solution that may be very close or may actually be the ideal solution then you could implement a heuristic algorithm to solve the Traveling Salesman Problem and find a (relatively) optimal solution in a fraction of the time.
+Heuristic solutions are solution techniques that are not necessarily optimal, but are close enough to optimal for the task at hand. For example if you wanted to find the absolute best path through a Traveling Salesman Problem  with 80,000 cities you would have to test every possible combination of each city; however, if you were willing to accept a solution that may be very close to the ideal solution (or may actually be the ideal solution) then you could implement a heuristic algorithm to solve the Traveling Salesman Problem and find a (relatively) optimal solution in a fraction of the time.
 
 The Genetic Algorithm is a type of heuristic algorithm.
